@@ -7,6 +7,7 @@ C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\De
 C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\ConsoleAppOnGIT.AssemblyInfoInputs.cache
 C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\ConsoleAppOnGIT.AssemblyInfo.cs
 C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\ConsoleAppOnGIT.csproj.CoreCompileInputs.cache
+C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\ConsoleAppOnGIT.sourcelink.json
 C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\ConsoleAppOnGIT.dll
 C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\refint\ConsoleAppOnGIT.dll
 C:\Users\m.a.khaja.moinuddin\source\repos\ConsoleAppOnGIT\ConsoleAppOnGIT\obj\Debug\net8.0\ConsoleAppOnGIT.pdb

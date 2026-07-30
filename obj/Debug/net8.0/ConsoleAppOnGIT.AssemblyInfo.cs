@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ConsoleAppOnGIT")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c15906904766e56faf1fa797329658d713b6fe6a")]
 [assembly: System.Reflection.AssemblyProductAttribute("ConsoleAppOnGIT")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ConsoleAppOnGIT")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
