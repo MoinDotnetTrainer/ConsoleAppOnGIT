@@ -11,5 +11,9 @@ namespace ConsoleAppOnGIT
         public void test() {
             Console.WriteLine("test");
         }
+
+        public void Test1() {
+            Console.WriteLine("test 1");
+        }
     }
 }
